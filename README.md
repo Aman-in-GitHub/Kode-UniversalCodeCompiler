@@ -35,7 +35,7 @@ To set up the development environment, you'll need [Bun](https://bun.sh) install
    git clone https://github.com/Aman-in-GitHub/Kode-UniversalCodeCompiler.git
    cd kode
    ```
-   
+
 2. Install all the dependencies
 
    ```bash
@@ -47,25 +47,22 @@ To set up the development environment, you'll need [Bun](https://bun.sh) install
    ```bash
    bun run dev
    ```
-   
-   
-## Contributing 
+
+## Contributing
 
 I welcome contributions to Kode from the open-source community.
-If you'd like to contribute, please follow these steps: 
+If you'd like to contribute, please follow these steps:
 
-1. Fork the repository. 
-2.  Create a new branch for your feature or bug fix. 
-3. Make your changes and commit them. 
-4. Push your changes to your fork. 
+1. Fork the repository.
+2. Create a new branch for your feature or bug fix.
+3. Make your changes and commit them.
+4. Push your changes to your fork.
 5. Create a pull request to the main Kode repository.
 
 ## License
 
 Kode is licensed under the [MIT License](LICENSE)
 
-## Contact 
+## Contact
 
-If you have any questions or feedback, you can reach out to me at [amanchandinc@gmail](mailto:amanchandinc@gmail.com) 
-
-`Tip - Add an @`
+If you have any questions or feedback, you can reach out to me at [amanchandinc@gmail](mailto:amanchandinc@gmail.com)
