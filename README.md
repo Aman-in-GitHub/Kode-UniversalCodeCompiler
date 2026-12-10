@@ -1,6 +1,6 @@
 # Kode - The Right Way
 
-![Kode Logo](https://i.postimg.cc/0Nf6bXgf/kode-home.png)
+![Kode Logo](./screenshots/kode-home.png)
 
 Kode is an open-source code compiler that supports over 15 programming languages, features multiple themes, allows code copying and downloading in various file formats, provides instant compilation, and offers an easy-to-use UI interface.
 
@@ -14,7 +14,7 @@ Try it live at [Kode](https://kode-by-aman.netlify.app)
 - **Copy Code**: Copy your code to the clipboard with a single click.
 - **Code Export**: Easily copy and download your code in respective file formats.
 
-![Kode Compiler](https://i.postimg.cc/cH35Z3tf/kode-compiler.png)
+![Kode Compiler](./screenshots/kode-compiler.png)
 
 ## Usage
 
@@ -27,7 +27,7 @@ Try it live at [Kode](https://kode-by-aman.netlify.app)
 
 ## Installation
 
-To set up the development environment, you'll need Node.js and npm (or yarn) installed.
+To set up the development environment, you'll need [Bun](https://bun.sh) installed.
 
 1. Clone the repository:
 
@@ -39,13 +39,13 @@ To set up the development environment, you'll need Node.js and npm (or yarn) ins
 2. Install all the dependencies
 
    ```bash
-   npm install
+   bun install
    ```
 
 3. Start your development server
 
    ```bash
-   npm run dev
+   bun run dev
    ```
    
    

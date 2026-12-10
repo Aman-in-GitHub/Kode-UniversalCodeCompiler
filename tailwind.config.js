@@ -17,8 +17,8 @@ module.exports = {
     },
     extend: {
       fontFamily: {
-        primary: 'Inter',
-        typo: 'Noto Sans'
+        primary: ['Inter Variable', 'system-ui', 'sans-serif'],
+        typo: ['Noto Sans Variable', 'system-ui', 'sans-serif']
       },
       colors: {
         lightest: '#ccff33',

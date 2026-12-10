@@ -1,18 +1,6 @@
-import { useEffect } from 'react';
-import useLocalStorage from '@/hooks/useLocalStorage';
-import { useNavigate, Link } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 
 const Home = () => {
-  const navigate = useNavigate();
-
-  useEffect(() => {
-    const isLogged = useLocalStorage('isLoggedIn').getItem();
-
-    if (!isLogged) {
-      navigate('login', { replace: true });
-    }
-  }, []);
-
   return (
     <>
       <main className="bg-[#fdfdfd] font-typo dark:bg-darkMode px-4 md:px-12 lg:px-16 text-black dark:text-white select-none flex items-center justify-center flex-col h-[90vh] lg:h-[88vh] bg-[url(/grid.svg)] dark:bg-[url(/darkGrid.svg)] overflow-hidden pt-[-55px] lg:pt-0">

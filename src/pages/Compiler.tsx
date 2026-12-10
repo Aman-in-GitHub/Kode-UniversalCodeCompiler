@@ -75,7 +75,6 @@ import 'ace-builds/src-noconflict/theme-clouds';
 
 import { DialogInput } from '@/elements/DialogInput';
 import { FileName } from '@/elements/FileName';
-import { useNavigate } from 'react-router-dom';
 
 const languages = [
   {
@@ -192,8 +191,6 @@ function Compiler() {
 
   const { toast } = useToast();
 
-  const navigate = useNavigate();
-
   const queryClient = useQueryClient();
 
   const { setItem: setLang, getItem: getLang } = useLocalStorage('lang');
@@ -232,12 +229,6 @@ function Compiler() {
   }, []);
 
   useEffect(() => {
-    const isLogged = useLocalStorage('isLoggedIn').getItem();
-
-    if (!isLogged) {
-      navigate('/login', { replace: true });
-    }
-
     function updateWindowDimensions() {
       setScreenWidth(window.innerWidth);
     }
