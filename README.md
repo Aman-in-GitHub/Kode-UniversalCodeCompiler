@@ -4,7 +4,7 @@
 
 Kode is an open-source code compiler that supports over 15 programming languages, features multiple themes, allows code copying and downloading in various file formats, provides instant compilation, and offers an easy-to-use UI interface.
 
-Try it live at [Kode](https://kode-by-aman.netlify.app)
+Try it live at [Kode](https://kode.amanchand.com.np)
 
 ## Features
 
@@ -18,7 +18,7 @@ Try it live at [Kode](https://kode-by-aman.netlify.app)
 
 ## Usage
 
-1. Visit [Kode](https://kode-by-aman.netlify.app) to access the online code compiler.
+1. Visit [Kode](https://kode.amanchand.com.np) to access the online code compiler.
 2. Choose your preferred programming language from the dropdown.
 3. Write or paste your code into the editor.
 4. Customize the theme if desired.
@@ -42,11 +42,27 @@ To set up the development environment, you'll need [Bun](https://bun.sh) install
    bun install
    ```
 
-3. Start your development server
+3. Add your [JDoodle](https://www.jdoodle.com/compiler-api) API keys to `.dev.vars`
+
+   ```bash
+   cp .dev.vars.example .dev.vars
+   ```
+
+4. Start your development server
 
    ```bash
    bun run dev
    ```
+
+## Deployment
+
+Kode runs on [Cloudflare Workers](https://developers.cloudflare.com/workers/). The Worker in `worker/` serves the site and runs code through JDoodle at `/api/execute`, so the API keys never reach the browser. It deploys with the [`cf` CLI](https://github.com/cloudflare/cf), configured in `cloudflare.config.ts`.
+
+With your JDoodle keys in `.dev.vars`, build and deploy. The keys are uploaded as Worker secrets with each deploy.
+
+```bash
+bun run deploy
+```
 
 ## Contributing
 
